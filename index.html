@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de Facturación Electrónica - HGI Software</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+  <style>
+      html, body {
+          height: 100%;
+          margin: 0;
+          padding: 0;
+      }
+
+      body {
+          background-color: #f5f6fa;
+          font-family: "Segoe UI", Roboto, sans-serif;
+          padding-bottom: 70px; 
+      }
+
+      .navbar {
+          height: 65px;
+      }
+
+      .nav-menu a {
+          text-decoration: none;
+          font-weight: 600;
+          color: #3a3a3a;
+          padding: 10px 20px;
+          border-radius: 6px;
+          transition: all .2s ease-in-out;
+      }
+
+      .nav-menu a:hover {
+          background-color: #e5e7eb;
+      }
+
+      .card-panel {
+          background: white;
+          border-radius: 12px;
+          padding: 32px;
+          height: 300px;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+          transition: transform .15s ease;
+      }
+
+      .card-panel:hover {
+          transform: translateY(-4px);
+      }
+
+      .menu-highlight button {
+          min-width: 180px;
+          font-weight: 600;
+          border-radius: 10px;
+      }
+
+      h1 {
+          font-weight: 700;
+          color: #333;
+      }
+
+      p {
+          color: #555;
+      }
+
+      .card-icon {
+          width: 140px;
+          height: 140px;
+          object-fit: contain;
+          margin-bottom: 20px;
+          opacity: 0.95;
+      }
+
+      footer {
+          background-color: #000;
+          color: #fff;
+          text-align: center;
+          padding: 15px 0;
+          position: fixed;
+          bottom: 0;
+          left: 0;
+          width: 100%;
+          font-size: 15px;
+      }
+
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-dark bg-dark px-4 d-flex justify-content-between align-items-center shadow">
+      <span class="navbar-brand h4 mb-0">@ HGI Software</span>
+      <input class="form-control w-50" placeholder="Buscar factura o cliente..." style="max-width: 500px;">
+      <a href="#" class="text-white fw-semibold">Iniciar sesión</a>
+  </nav>
+
+  <div class="nav-menu d-flex justify-content-center gap-4 mt-4">
+      <a href="#">Facturación</a>
+      <a href="#">Clientes</a>
+      <a href="#">Reportes</a>
+      <a href="#">Configuración</a>
+  </div>
+
+  <section class="text-center mt-5">
+      <h1>Panel de facturación electrónica</h1>
+      <p class="mt-2">Gestione la emisión, validación y trazabilidad de facturas electrónicas con conexión directa a la DIAN.</p>
+
+      <div class="menu-highlight d-flex justify-content-center gap-3 mt-4">
+          <button class="btn btn-dark px-4 py-2">Facturas recientes</button>
+          <button class="btn btn-outline-secondary px-4 py-2">Clientes frecuentes</button>
+      </div>
+  </section>
+
+  <div class="container mt-5">
+      <div class="row g-4">
+
+          <div class="col-md-3">
+              <div class="card-panel text-center">
+                  <img src="facturasemitidas.png" class="card-icon" alt="Facturas emitidas">
+                  <h5 class="fw-semibold">Facturas emitidas</h5>
+              </div>
+          </div>
+
+          <div class="col-md-3">
+              <div class="card-panel text-center">
+                  <img src="facturasrechazadas.png" class="card-icon" alt="Facturas rechazadas">
+                  <h5 class="fw-semibold">Facturas rechazadas</h5>
+              </div>
+          </div>
+
+          <div class="col-md-3">
+              <div class="card-panel text-center">
+                  <img src="clientesfrecuentes.png" class="card-icon" alt="Clientes frecuentes">
+                  <h5 class="fw-semibold">Clientes frecuentes</h5>
+              </div>
+          </div>
+
+          <div class="col-md-3">
+              <div class="card-panel text-center">
+                  <img src="reportesfiscales.png" class="card-icon" alt="Reportes fiscales">
+                  <h5 class="fw-semibold">Reportes fiscales</h5>
+              </div>
+          </div>
+
+      </div>
+  </div>
+
+  <footer>
+      HGI Software © 2025 — Realizado por Yokcel Alejandro Ibarra
+  </footer>
+
+</body>
+</html>
